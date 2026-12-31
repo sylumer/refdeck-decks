@@ -1,0 +1,10 @@
+id: com.thoughtasylum.mac
+displayName: Mac & Apple Development
+description: "macOS shortcuts, Spotlight searches, hidden settings, and Library folders, plus Swift, Xcode, the Simulator, AppleScript, Homebrew, and automating RefDeck."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.callout
+  - com.thoughtasylum.collapse
+  - com.thoughtasylum.kbd

@@ -1,0 +1,8 @@
+id: com.thoughtasylum.radio-morse-code
+displayName: Radio & Morse Code
+description: "Morse letters, numbers, punctuation, and prosigns to see and hear, with the phonetic alphabet, distress calls, ten-codes, Q-codes, and radio bands."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.morse

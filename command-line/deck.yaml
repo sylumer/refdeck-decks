@@ -1,0 +1,10 @@
+id: com.thoughtasylum.command-line
+displayName: Command Line
+description: "Everyday Terminal help: Git, Vim, tmux, Zsh, curl, and jq, plus cron schedules, file permissions, exit codes, and terminal colours."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.callout
+  - com.thoughtasylum.collapse
+  - com.thoughtasylum.copy

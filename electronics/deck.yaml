@@ -1,0 +1,9 @@
+id: com.thoughtasylum.electronics
+displayName: Electronics
+description: "Read or build resistor colour codes, and look up wire gauges, their sizes, and common uses."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.math
+  - com.thoughtasylum.resistor

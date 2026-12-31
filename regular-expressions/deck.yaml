@@ -1,0 +1,8 @@
+id: com.thoughtasylum.regular-expressions
+displayName: Regular Expressions
+description: "The core syntax, and what differs in JavaScript, Python, Java, .NET, Go, Rust, ICU, PCRE, PCRE2 (PHP), and the POSIX versions used by grep and sed."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.callout

@@ -1,0 +1,6 @@
+id: com.thoughtasylum.3d-printing
+displayName: 3D Printing
+description: "Filament types compared, and the words used for FDM printers, settings, and common print problems."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com

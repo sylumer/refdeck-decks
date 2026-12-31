@@ -1,0 +1,8 @@
+id: com.thoughtasylum.photo-video
+displayName: Photo & Video
+description: "How aperture, shutter speed, and ISO work together, with sliders to try, plus video resolutions, frame rates, and codecs."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.math

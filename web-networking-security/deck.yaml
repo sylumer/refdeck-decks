@@ -1,0 +1,9 @@
+id: com.thoughtasylum.web-networking-security
+displayName: Web, Networking & Security
+description: "HTTP headers and status codes, MIME types, DNS, ports, protocols, and subnets, plus TLS, hashing, encoding, and stronger passwords."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.callout
+  - com.thoughtasylum.diagram

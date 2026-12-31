@@ -1,0 +1,10 @@
+id: com.thoughtasylum.science
+displayName: Science
+description: "Physics, chemistry, and biology: laws of motion, relativity, quantum physics, the solar system, the periodic table, chemical bonds, pH, cells, and photosynthesis."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.copy
+  - com.thoughtasylum.hotspot
+  - com.thoughtasylum.math

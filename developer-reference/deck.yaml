@@ -1,0 +1,10 @@
+id: com.thoughtasylum.developer-reference
+displayName: Developer Reference
+description: "Package managers, Docker, and Kubernetes, with quick guides to SQL, YAML, JSON Schema, Markdown, Jekyll, version numbers, date formats, time zones, and software licences."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.callout
+  - com.thoughtasylum.collapse
+  - com.thoughtasylum.diagram

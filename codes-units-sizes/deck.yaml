@@ -1,0 +1,9 @@
+id: com.thoughtasylum.codes-units-sizes
+displayName: Codes, Units & Sizes
+description: "Country and currency codes, paper and envelope sizes, SI prefixes, and byte units, plus colours, number bases, Roman numerals, Braille, ASCII, and Unicode."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.callout
+  - com.thoughtasylum.copy

@@ -1,0 +1,8 @@
+id: com.thoughtasylum.mathematics
+displayName: Mathematics
+description: "Areas, perimeters, volumes, and surface areas, with Pythagoras, trigonometry, quadratic equations, calculus, linear algebra, and statistics."
+version: "1.0"
+author: Stephen Millard
+authorWebsite: https://refdeck.thoughtasylum.com
+plugins:
+  - com.thoughtasylum.math
